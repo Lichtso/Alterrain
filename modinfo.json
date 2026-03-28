@@ -6,6 +6,6 @@
     "description": "An Alternative Terrain Generator",
     "version": "0.4.1",
     "dependencies": {
-        "game": "1.22.0-pre.5"
+        "game": "1.22.0-rc.6"
     }
 }

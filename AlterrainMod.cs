@@ -40,11 +40,8 @@ namespace Alterrain
             handles.OnChunkColumnGen[(int)EnumWorldGenPass.TerrainFeatures].RemoveAt(GenTerraPostProcess);
             var GenPonds = handles.OnChunkColumnGen[(int)EnumWorldGenPass.TerrainFeatures].FindIndex(a => a.Method.DeclaringType == typeof(GenPonds));
             handles.OnChunkColumnGen[(int)EnumWorldGenPass.TerrainFeatures].RemoveAt(GenPonds);
-            var GenDungeons = handles.OnChunkColumnGen[(int)EnumWorldGenPass.TerrainFeatures].FindIndex(a => a.Method.DeclaringType == typeof(GenDungeons));
-            handles.OnChunkColumnGen[(int)EnumWorldGenPass.TerrainFeatures].RemoveAt(GenDungeons);
             var GenRivulets = handles.OnChunkColumnGen[(int)EnumWorldGenPass.Vegetation].FindIndex(a => a.Method.DeclaringType == typeof(GenRivulets));
             handles.OnChunkColumnGen[(int)EnumWorldGenPass.Vegetation].RemoveAt(GenRivulets);
-            handles.OnMapRegionGen.RemoveAt(handles.OnMapRegionGen.FindIndex(a => a.Method.DeclaringType == typeof(GenDungeons)));
             handles.OnMapRegionGen.Add(OnMapRegionGen);
             handles.OnChunkColumnGen[(int)EnumWorldGenPass.Terrain].Insert(0, OnChunkColumnGen);
             drainageSystems = new Dictionary<FastVec2i, List<QuadraticBezierCurve>>();
