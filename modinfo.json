@@ -4,7 +4,7 @@
     "name": "Alterrain",
     "authors": ["Lichtso"],
     "description": "An Alternative Terrain Generator",
-    "version": "0.4.1",
+    "version": "0.4.2",
     "dependencies": {
         "game": "1.22.0-rc.6"
     }
